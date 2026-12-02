@@ -4,6 +4,8 @@
 
 ## 截图
 
+![挥手动画](docs/screenshots/pet-wave.gif)
+
 ![桌宠运行中](docs/screenshots/pet-on-screen.png)
 
 ![控制面板](docs/screenshots/control-panel.png)
